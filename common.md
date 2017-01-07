@@ -17,4 +17,5 @@ Currently, common contains the following modules:
 * [[Pre- and Postfix|common::pre-postfix]]
 * [[Singleton|common::singleton]]
 * [[Tokenizer|common::tokenizer]]
-* [[Type names|common::type-name]]
+* [[Type Names|common::type-name]]
+* [[Type Names|celma::type<>::name()]]
