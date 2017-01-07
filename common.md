@@ -18,4 +18,3 @@ Currently, common contains the following modules:
 * [[Singleton|common::singleton]]
 * [[Tokenizer|common::tokenizer]]
 * [[Type Names|common::type-name]]
-* [[Type Names|celma::type<>::name()]]
