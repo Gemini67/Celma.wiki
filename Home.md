@@ -7,6 +7,8 @@
 * [[prog_args]]
 
 ## Project History
+* Version 0.12, 2017-01-29<br>
+  Added module `ManagedThread`, a small helper class that helps to check if a tread is still active or not.
 * Version 0.11, 2017-01-05<br>
   Argument handler now supports destination type 'tuple'.
 * Version 0.10, 2017-01-04<br>
